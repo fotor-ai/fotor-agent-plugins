@@ -7,7 +7,7 @@
 <p align="center">Create images, videos, and audio with Fotor — right in your AI agent.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=collection&amp;message=0.14.0-test.3&amp;color=087f8c&amp;style=flat-square" alt="Version 0.14.0-test.3" />
+  <img src="https://img.shields.io/static/v1?label=collection&amp;message=0.15.0-test.1&amp;color=087f8c&amp;style=flat-square" alt="Version 0.15.0-test.1" />
   <img src="https://img.shields.io/static/v1?label=channel&amp;message=test&amp;color=a56800&amp;style=flat-square" alt="test channel" />
   <a href="LICENSE"><img src="https://img.shields.io/static/v1?label=license&amp;message=Apache-2.0&amp;color=57606a&amp;style=flat-square" alt="Apache-2.0 license" /></a>
 </p>
@@ -64,7 +64,8 @@ Available models, parameters, and operations come from the connected Fotor servi
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/hermes-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/hermes.svg" /><img src="assets/agents/hermes.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Hermes Agent Desktop / CLI** | 0.11.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#hermes) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/omp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/omp.svg" /><img src="assets/agents/omp.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **omp (oh-my-pi)** | 0.12.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#omp) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/antigravity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/antigravity.svg" /><img src="assets/agents/antigravity.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Google Antigravity App / CLI** | 0.13.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#antigravity) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/cline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/cline.svg" /><img src="assets/agents/cline.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Cline Desktop / CLI** | 0.14.0-test.3 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/unreleased-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/unreleased.svg" /><img src="assets/status/unreleased.svg" width="100" height="24" alt="Unreleased" align="absmiddle" /></picture> | [Install](#cline) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/cline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/cline.svg" /><img src="assets/agents/cline.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Cline Desktop / CLI** | 0.14.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#cline) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/copilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/copilot.svg" /><img src="assets/agents/copilot.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **GitHub Copilot CLI / Desktop** | 0.15.0-test.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/unreleased-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/unreleased.svg" /><img src="assets/status/unreleased.svg" width="100" height="24" alt="Unreleased" align="absmiddle" /></picture> | [Install](#copilot) |
 
 <a id="codex"></a>
 
@@ -650,6 +651,14 @@ and reload checks, not native market installation or automatic bundle upgrades.
 
 ### Hermes plugin installation
 
+#### Install from the Desktop catalog
+
+In Hermes Agent Desktop, select your profile and open **Capabilities → Plugins**.
+Search for `fotor` with the tier filter set to **All** or **Community**.
+On the **Fotor** card, check the listed version and click **Install** (**+**).
+Enable the plugin if needed, then follow the
+[MCP connection steps](#hermes-mcp-registration-and-connection) in the same profile.
+
 #### Test release
 
 Select `release/test` once that public source is verified.
@@ -688,10 +697,7 @@ hermes -p "$hermes_profile" plugins enable fotor
 hermes -p "$hermes_profile" plugins list --user --json
 ```
 
-Omit `--ref` for this route so Hermes records the reviewed catalog origin.
-Desktop may install the same entry through its native catalog UI; select the
-intended profile and verify the actual source. Shared loading is distinct from
-a separate UI installation. Keep the independent MCP registration below.
+Omit `--ref` when installing by name so Hermes records the reviewed catalog origin.
 
 ### Hermes MCP registration and connection
 
@@ -914,7 +920,7 @@ verification and recovery.
 ```
 
 The Cline package is `plugins/cline/fotor/` in this checkout. Check that its
-`plugin.json` names `fotor` and version **0.14.0-test.3** (test channel).
+`plugin.json` names `fotor` and version **0.14.0** (production channel).
 
 ### Install or update the six skills
 
@@ -961,6 +967,39 @@ Package replacement preserves Cline's separately managed registration, native
 grant, tool approvals and timeouts. Use Cline's plugin controls for the installed source. [Cline authentication guide](plugins/cline/fotor/skills/fotor-connect/references/authentication.md)
 
 
+<a id="copilot"></a>
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/copilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/copilot.svg" /><img src="assets/agents/copilot.svg" width="24" height="24" alt="" align="absmiddle" /></picture>&nbsp; GitHub Copilot CLI / Desktop
+
+### Install in Copilot CLI
+
+Register Fotor's marketplace, then install the plugin.
+
+```bash
+copilot plugin marketplace add https://github.com/fotor-ai/fotor-agent-plugins.git#release/test
+copilot plugin install fotor@fotor-ai
+copilot plugin list --json
+copilot skill list --json
+copilot mcp get fotor --json
+```
+
+If `fotor-ai` is already registered, check its source with
+`copilot plugin marketplace list` before switching. In the Copilot marketplace
+(`.github/plugin/marketplace.json`), Fotor resolves to `./plugins/copilot/fotor`.
+Check the installed version, six skills and plugin-owned `fotor` MCP service.
+Open `/mcp` in a new local session to check the connection.
+
+### Install in Copilot Desktop
+
+1. Open a project on **This computer**. In **Customize**, open marketplace
+   settings next to the marketplace selector and choose **Add marketplace**.
+2. Enter `https://github.com/fotor-ai/fotor-agent-plugins.git#release/test`. Select the **fotor-ai** marketplace,
+   search for **Fotor** and click **Install**.
+3. Under **Installed**, check the Fotor version. Under **Skills** and **MCP**,
+   check the six Fotor skills and the plugin's `fotor` service. Use your
+   existing grant or follow the [native authorization steps](plugins/copilot/fotor/skills/fotor-connect/references/authentication.md).
+
+
 ## Documentation
 
 - [Codex plugin guide](plugins/codex/fotor/README.md)
@@ -975,6 +1014,7 @@ grant, tool approvals and timeouts. Use Cline's plugin controls for the installe
 - [omp (oh-my-pi) plugin guide](plugins/omp/fotor/README.md)
 - [Google Antigravity App / CLI plugin guide](plugins/antigravity/fotor/README.md)
 - [Cline Desktop / CLI plugin guide](plugins/cline/fotor/README.md)
+- [GitHub Copilot CLI / Desktop plugin guide](plugins/copilot/fotor/README.md)
 
 <details>
 <summary>Service and verification</summary>

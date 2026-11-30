@@ -3,8 +3,8 @@
 <p align="center"><img src="assets/logo.svg" width="72" alt="Fotor logo" /></p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=version&amp;message=0.14.0-test.3&amp;color=087f8c&amp;style=flat-square" height="20" alt="Version" />
-  <img src="https://img.shields.io/static/v1?label=channel&amp;message=test&amp;color=a56800&amp;style=flat-square" height="20" alt="Release channel" />
+  <img src="https://img.shields.io/static/v1?label=version&amp;message=0.14.0&amp;color=087f8c&amp;style=flat-square" height="20" alt="Version" />
+  <img src="https://img.shields.io/static/v1?label=channel&amp;message=production&amp;color=238636&amp;style=flat-square" height="20" alt="Release channel" />
   <img src="https://img.shields.io/static/v1?label=license&amp;message=Apache-2.0&amp;color=57606a&amp;style=flat-square" height="20" alt="Apache-2.0 license" />
 </p>
 
@@ -15,8 +15,8 @@ Fotor credit balance.
 | Field | Value |
 | --- | --- |
 | Plugin | `fotor` |
-| Version | `0.14.0-test.3` |
-| Release channel | `test` |
+| Version | `0.14.0` |
+| Release channel | `production` |
 | Client baseline | Cline Desktop 0.0.50 · Cline CLI 3.0.75 |
 | Remote service | `https://mcp.fotor.com/mcp` |
 
@@ -32,8 +32,10 @@ and its skills in `cline config skills --json` first. Also check for an
 existing portable copy at `~/.agents/plugins/fotor/`. Keep one active Fotor
 skill source per Hub.
 
+Set `release_tag` to the published collection tag containing this Cline version.
+
 ```bash
-cline plugin install "https://github.com/fotor-ai/fotor-agent-plugins.git@release/test"
+cline plugin install "https://github.com/fotor-ai/fotor-agent-plugins.git@$release_tag"
 ```
 
 Open a new session. Check that `cline config plugins --json` includes
@@ -58,7 +60,7 @@ service and its grant in place.
 
 ### Get the Cline package
 
-Open the collection's [`release/test`](https://github.com/fotor-ai/fotor-agent-plugins/tree/release/test) on GitHub. Copy the full 40-character **commit** shown on GitHub. In Bash
+On [GitHub Tags](https://github.com/fotor-ai/fotor-agent-plugins/tags), choose a formal collection tag whose version table lists Cline **0.14.0**. Set `release_tag` to that tag's exact name. Copy the full 40-character **commit** shown on GitHub. In Bash
 on the Hub host, set `public_sha` to that value and `checkout` to a new
 absolute directory outside `~/.agents/plugins/`. Keep this checkout for
 verification and recovery.
@@ -69,7 +71,7 @@ verification and recovery.
   umask 022
   test -n "$public_sha"
   test ! -e "$checkout" && test ! -L "$checkout" || exit 1
-  git clone --single-branch --branch release/test \
+  git clone --single-branch --branch "$release_tag" \
     https://github.com/fotor-ai/fotor-agent-plugins.git "$checkout"
   test "$(git -C "$checkout" rev-parse HEAD)" = "$public_sha"
   git -C "$checkout" checkout --detach "$public_sha"
@@ -77,7 +79,7 @@ verification and recovery.
 ```
 
 The Cline package is `plugins/cline/fotor/` in this checkout. Check that its
-`plugin.json` names `fotor` and version **0.14.0-test.3** (test channel).
+`plugin.json` names `fotor` and version **0.14.0** (production channel).
 
 ### Install or update the six skills
 
