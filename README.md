@@ -7,7 +7,7 @@
 <p align="center">Create images, videos, and audio with Fotor — right in your AI agent.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=collection&amp;message=0.15.0-test.2&amp;color=087f8c&amp;style=flat-square" alt="Version 0.15.0-test.2" />
+  <img src="https://img.shields.io/static/v1?label=collection&amp;message=0.15.0-test.3&amp;color=087f8c&amp;style=flat-square" alt="Version 0.15.0-test.3" />
   <img src="https://img.shields.io/static/v1?label=channel&amp;message=test&amp;color=a56800&amp;style=flat-square" alt="test channel" />
   <a href="LICENSE"><img src="https://img.shields.io/static/v1?label=license&amp;message=Apache-2.0&amp;color=57606a&amp;style=flat-square" alt="Apache-2.0 license" /></a>
 </p>
@@ -50,22 +50,119 @@ Available models, parameters, and operations come from the connected Fotor servi
 
 ## Supported Agents
 
-| Agent | Fotor Plugin Version | Status | Quick Start |
-| --- | --- | --- | --- |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/codex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/codex.svg" /><img src="assets/agents/codex.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Codex** | 0.8.2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#codex) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/claude-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/claude-code.svg" /><img src="assets/agents/claude-code.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Claude Code** | 0.8.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#claude-code) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/cursor-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/cursor.svg" /><img src="assets/agents/cursor.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Cursor** | 0.8.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#cursor) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/grok-bot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/grok-bot.svg" /><img src="assets/agents/grok-bot.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Grok Bot** | 0.8.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#grok-bot-installation-and-authorization) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/pi-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/pi.svg" /><img src="assets/agents/pi.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Pi** | 0.8.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#pi) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/dsh-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/dsh.svg" /><img src="assets/agents/dsh.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **DeepSeek Harness** | 0.8.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#dsh) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/kimi-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/kimi.svg" /><img src="assets/agents/kimi.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Kimi Code Desktop / CLI** | 0.8.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#kimi) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/opencode-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/opencode.svg" /><img src="assets/agents/opencode.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **OpenCode Desktop / CLI** | 0.9.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#opencode) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/kilo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/kilo.svg" /><img src="assets/agents/kilo.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Kilo CLI** | 0.10.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#kilo) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/hermes-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/hermes.svg" /><img src="assets/agents/hermes.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Hermes Agent Desktop / CLI** | 0.11.1 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#hermes) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/omp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/omp.svg" /><img src="assets/agents/omp.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **omp (oh-my-pi)** | 0.12.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#omp) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/antigravity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/antigravity.svg" /><img src="assets/agents/antigravity.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Google Antigravity App / CLI** | 0.13.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#antigravity) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/cline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/cline.svg" /><img src="assets/agents/cline.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Cline Desktop / CLI** | 0.14.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#cline) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/copilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/copilot.svg" /><img src="assets/agents/copilot.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **GitHub Copilot Desktop / CLI** | 0.15.0-test.2 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/unreleased-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/unreleased.svg" /><img src="assets/status/unreleased.svg" width="100" height="24" alt="Unreleased" align="absmiddle" /></picture> | [Install](#copilot) |
+<table width="100%">
+<thead>
+<tr>
+<th align="left" width="36%">Agent</th>
+<th align="center">Clients</th>
+<th align="center" width="26%">Fotor Plugin Version</th>
+<th align="center" width="21%">Status</th>
+<th align="center" width="17%">Quick Start</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/codex-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/codex.svg" /><img src="assets/agents/codex.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Codex</strong></td>
+<td align="center"><img src="assets/agents/client-desktop.svg" width="18" height="18" alt="Desktop" title="Desktop" align="absmiddle" /> <img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.8.2</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#codex">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/claude-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/claude-code.svg" /><img src="assets/agents/claude-code.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Claude Code</strong></td>
+<td align="center"><img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.8.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#claude-code">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/cursor-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/cursor.svg" /><img src="assets/agents/cursor.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Cursor</strong></td>
+<td align="center"><img src="assets/agents/client-ide.svg" width="18" height="18" alt="IDE" title="IDE" align="absmiddle" /> <img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.8.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#cursor">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/grok-bot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/grok-bot.svg" /><img src="assets/agents/grok-bot.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Grok Bot</strong></td>
+<td align="center"><img src="assets/agents/client-bot-chat.svg" width="18" height="18" alt="Bot chat" title="Bot chat" align="absmiddle" /></td>
+<td align="center">0.8.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#grok-bot-installation-and-authorization">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/pi-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/pi.svg" /><img src="assets/agents/pi.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Pi</strong></td>
+<td align="center"><img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.8.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#pi">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/dsh-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/dsh.svg" /><img src="assets/agents/dsh.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>DeepSeek Harness</strong></td>
+<td align="center"><img src="assets/agents/client-web.svg" width="18" height="18" alt="Web" title="Web" align="absmiddle" /></td>
+<td align="center">0.8.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#dsh">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/kimi-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/kimi.svg" /><img src="assets/agents/kimi.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Kimi Code</strong></td>
+<td align="center"><img src="assets/agents/client-desktop.svg" width="18" height="18" alt="Desktop" title="Desktop" align="absmiddle" /> <img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.8.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#kimi">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/opencode-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/opencode.svg" /><img src="assets/agents/opencode.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>OpenCode</strong></td>
+<td align="center"><img src="assets/agents/client-desktop.svg" width="18" height="18" alt="Desktop" title="Desktop" align="absmiddle" /> <img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.9.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#opencode">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/kilo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/kilo.svg" /><img src="assets/agents/kilo.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Kilo</strong></td>
+<td align="center"><img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.10.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#kilo">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/hermes-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/hermes.svg" /><img src="assets/agents/hermes.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Hermes Agent</strong></td>
+<td align="center"><img src="assets/agents/client-desktop.svg" width="18" height="18" alt="Desktop" title="Desktop" align="absmiddle" /> <img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.11.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#hermes">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/omp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/omp.svg" /><img src="assets/agents/omp.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>omp (oh-my-pi)</strong></td>
+<td align="center"><img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.12.0</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#omp">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/antigravity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/antigravity.svg" /><img src="assets/agents/antigravity.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Google Antigravity</strong></td>
+<td align="center"><img src="assets/agents/client-desktop.svg" width="18" height="18" alt="Desktop" title="Desktop" align="absmiddle" /> <img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.13.0</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#antigravity">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/cline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/cline.svg" /><img src="assets/agents/cline.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Cline</strong></td>
+<td align="center"><img src="assets/agents/client-desktop.svg" width="18" height="18" alt="Desktop" title="Desktop" align="absmiddle" /> <img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.14.0</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
+<td align="center"><a href="#cline">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/copilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/copilot.svg" /><img src="assets/agents/copilot.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>GitHub Copilot</strong></td>
+<td align="center"><img src="assets/agents/client-desktop.svg" width="18" height="18" alt="Desktop" title="Desktop" align="absmiddle" /> <img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></td>
+<td align="center">0.15.0-test.2</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/unreleased-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/unreleased.svg" /><img src="assets/status/unreleased.svg" width="100" height="24" alt="Unreleased" align="absmiddle" /></picture></td>
+<td align="center"><a href="#copilot">Install</a></td>
+</tr>
+</tbody>
+</table>
+
+**Clients** · <img src="assets/agents/client-desktop.svg" width="18" height="18" alt="" title="Desktop" align="absmiddle" /> Desktop · <img src="assets/agents/client-cli.svg" width="18" height="18" alt="" title="CLI" align="absmiddle" /> CLI · <img src="assets/agents/client-ide.svg" width="18" height="18" alt="" title="IDE" align="absmiddle" /> IDE · <img src="assets/agents/client-web.svg" width="18" height="18" alt="" title="Web" align="absmiddle" /> Web · <img src="assets/agents/client-bot-chat.svg" width="18" height="18" alt="" title="Bot chat" align="absmiddle" /> Bot chat
 
 <a id="codex"></a>
 
