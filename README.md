@@ -65,7 +65,7 @@ Available models, parameters, and operations come from the connected Fotor servi
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/omp-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/omp.svg" /><img src="assets/agents/omp.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **omp (oh-my-pi)** | 0.12.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#omp) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/antigravity-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/antigravity.svg" /><img src="assets/agents/antigravity.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Google Antigravity App / CLI** | 0.13.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#antigravity) |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/cline-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/cline.svg" /><img src="assets/agents/cline.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **Cline Desktop / CLI** | 0.14.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#cline) |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/copilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/copilot.svg" /><img src="assets/agents/copilot.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **GitHub Copilot CLI / Desktop** | 0.15.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#copilot) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/copilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/copilot.svg" /><img src="assets/agents/copilot.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; **GitHub Copilot Desktop / CLI** | 0.15.0 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture> | [Install](#copilot) |
 
 <a id="codex"></a>
 
@@ -923,7 +923,17 @@ grant, tool approvals and timeouts. Use Cline's plugin controls for the installe
 
 <a id="copilot"></a>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/copilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/copilot.svg" /><img src="assets/agents/copilot.svg" width="24" height="24" alt="" align="absmiddle" /></picture>&nbsp; GitHub Copilot CLI / Desktop
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/copilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/copilot.svg" /><img src="assets/agents/copilot.svg" width="24" height="24" alt="" align="absmiddle" /></picture>&nbsp; GitHub Copilot Desktop / CLI
+
+### Install in Copilot Desktop
+
+1. Open a project on **This computer**. In **Customize**, open marketplace
+   settings next to the marketplace selector and choose **Add marketplace**.
+2. Enter `fotor-ai/fotor-agent-plugins`. Select the **fotor-ai** marketplace,
+   search for **Fotor** and click **Install**.
+3. Under **Installed**, check the Fotor version. Under **Skills** and **MCP**,
+   check the six Fotor skills and the plugin's `fotor` service. Use your
+   existing grant or follow the [native authorization steps](plugins/copilot/fotor/skills/fotor-connect/references/authentication.md).
 
 ### Install in Copilot CLI
 
@@ -943,16 +953,6 @@ If `fotor-ai` is already registered, check its source with
 Check the installed version, six skills and plugin-owned `fotor` MCP service.
 Open `/mcp` in a new local session to check the connection.
 
-### Install in Copilot Desktop
-
-1. Open a project on **This computer**. In **Customize**, open marketplace
-   settings next to the marketplace selector and choose **Add marketplace**.
-2. Enter `fotor-ai/fotor-agent-plugins`. Select the **fotor-ai** marketplace,
-   search for **Fotor** and click **Install**.
-3. Under **Installed**, check the Fotor version. Under **Skills** and **MCP**,
-   check the six Fotor skills and the plugin's `fotor` service. Use your
-   existing grant or follow the [native authorization steps](plugins/copilot/fotor/skills/fotor-connect/references/authentication.md).
-
 
 ## Documentation
 
@@ -968,7 +968,7 @@ Open `/mcp` in a new local session to check the connection.
 - [omp (oh-my-pi) plugin guide](plugins/omp/fotor/README.md)
 - [Google Antigravity App / CLI plugin guide](plugins/antigravity/fotor/README.md)
 - [Cline Desktop / CLI plugin guide](plugins/cline/fotor/README.md)
-- [GitHub Copilot CLI / Desktop plugin guide](plugins/copilot/fotor/README.md)
+- [GitHub Copilot Desktop / CLI plugin guide](plugins/copilot/fotor/README.md)
 
 <details>
 <summary>Service and verification</summary>
