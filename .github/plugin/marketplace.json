@@ -1,0 +1,13 @@
+{
+  "name": "fotor-ai",
+  "owner": {
+    "name": "Fotor"
+  },
+  "plugins": [
+    {
+      "name": "fotor",
+      "source": "./plugins/copilot/fotor",
+      "description": "Create images, video and audio with Fotor in GitHub Copilot."
+    }
+  ]
+}
