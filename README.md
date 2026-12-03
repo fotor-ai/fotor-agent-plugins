@@ -7,7 +7,7 @@
 <p align="center">Create images, videos, and audio with Fotor — right in your AI agent.</p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=collection&amp;message=0.15.0-test.4&amp;color=087f8c&amp;style=flat-square" alt="Version 0.15.0-test.4" />
+  <img src="https://img.shields.io/static/v1?label=collection&amp;message=0.16.0-test.1&amp;color=087f8c&amp;style=flat-square" alt="Version 0.16.0-test.1" />
   <img src="https://img.shields.io/static/v1?label=channel&amp;message=test&amp;color=a56800&amp;style=flat-square" alt="test channel" />
   <a href="LICENSE"><img src="https://img.shields.io/static/v1?label=license&amp;message=Apache-2.0&amp;color=57606a&amp;style=flat-square" alt="Apache-2.0 license" /></a>
 </p>
@@ -155,9 +155,16 @@ Available models, parameters, and operations come from the connected Fotor servi
 <tr>
 <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/copilot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/copilot.svg" /><img src="assets/agents/copilot.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>GitHub Copilot</strong></td>
 <td align="center"><picture><img src="assets/agents/client-desktop.svg" width="18" height="18" alt="Desktop" title="Desktop" align="absmiddle" /></picture> <picture><img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></picture></td>
-<td align="center">0.15.0-test.2</td>
-<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/unreleased-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/unreleased.svg" /><img src="assets/status/unreleased.svg" width="100" height="24" alt="Unreleased" align="absmiddle" /></picture></td>
+<td align="center">0.15.0</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
 <td align="center"><a href="#copilot">Install</a></td>
+</tr>
+<tr>
+<td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/devin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/devin.svg" /><img src="assets/agents/devin.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>Devin</strong></td>
+<td align="center"><picture><img src="assets/agents/client-desktop.svg" width="18" height="18" alt="Desktop" title="Desktop" align="absmiddle" /></picture> <picture><img src="assets/agents/client-cli.svg" width="18" height="18" alt="CLI" title="CLI" align="absmiddle" /></picture></td>
+<td align="center">0.16.0-test.1</td>
+<td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/unreleased-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/unreleased.svg" /><img src="assets/status/unreleased.svg" width="100" height="24" alt="Unreleased" align="absmiddle" /></picture></td>
+<td align="center"><a href="#devin">Install</a></td>
 </tr>
 </tbody>
 </table>
@@ -1097,6 +1104,55 @@ Check the installed version, six skills and plugin-owned `fotor` MCP service.
 Open `/mcp` in a new local session to check the connection.
 
 
+<a id="devin"></a>
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/devin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/devin.svg" /><img src="assets/agents/devin.svg" width="24" height="24" alt="" align="absmiddle" /></picture>&nbsp; Devin Desktop / CLI
+
+### Install on this computer
+
+Open [`release/test` on GitHub](https://github.com/fotor-ai/fotor-agent-plugins/tree/release/test) and check that its version table lists Devin **0.16.0-test.1**. Open the commit page for that revision and set
+`public_sha='…'` to its full 40-character commit SHA. Run this block in a
+directory where you can keep a new `fotor-devin` checkout.
+
+```bash
+(
+  set -eu
+  git clone --single-branch --branch release/test \
+    https://github.com/fotor-ai/fotor-agent-plugins.git fotor-devin
+  cd fotor-devin
+  test "$(git rev-parse HEAD)" = "$public_sha" || {
+    echo "Commit mismatch. Check the selected GitHub revision." >&2
+    exit 1
+  }
+  git checkout --detach "$public_sha"
+  devin plugins install --local ./plugins/devin/fotor
+  devin plugins info fotor
+)
+```
+
+Check that Fotor's source resolves to `plugins/devin/fotor` in this checkout.
+Devin links this directory on your computer, so keep it in place while Fotor
+is installed. Desktop and CLI under the same user configuration share this
+registration.
+
+### Devin Desktop
+
+Open **Agent View** for your project with `devin-desktop --agents /path/to/project`
+and select **Devin Local**. In **Customize**, check the enabled Fotor plugin under
+**Plugins**, its six skills under **Skills**, and the plugin-owned `fotor`
+service under **MCPs → This computer**. Start a new Devin Local conversation
+in that project.
+
+### Devin CLI
+
+Start a fresh CLI session in your project. Use `devin skills list` to find
+`/fotor:fotor-connect` and `devin skills show <id>` to inspect it. Find Fotor
+with `devin mcp list` and check its source with `devin mcp get <server>`.
+
+For either client, follow the [Fotor connection and sign-in guide](plugins/devin/fotor/skills/fotor-connect/references/authentication.md)
+if the service needs authorization.
+
+
 ## Documentation
 
 - [Codex plugin guide](plugins/codex/fotor/README.md)
@@ -1112,6 +1168,7 @@ Open `/mcp` in a new local session to check the connection.
 - [Google Antigravity App / CLI plugin guide](plugins/antigravity/fotor/README.md)
 - [Cline Desktop / CLI plugin guide](plugins/cline/fotor/README.md)
 - [GitHub Copilot Desktop / CLI plugin guide](plugins/copilot/fotor/README.md)
+- [Devin Desktop / CLI plugin guide](plugins/devin/fotor/README.md)
 
 <details>
 <summary>Service and verification</summary>

@@ -3,8 +3,8 @@
 <p align="center"><img src="assets/logo.svg" width="72" alt="Fotor logo" /></p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=version&amp;message=0.15.0-test.2&amp;color=087f8c&amp;style=flat-square" height="20" alt="Version" />
-  <img src="https://img.shields.io/static/v1?label=channel&amp;message=test&amp;color=a56800&amp;style=flat-square" height="20" alt="Release channel" />
+  <img src="https://img.shields.io/static/v1?label=version&amp;message=0.15.0&amp;color=087f8c&amp;style=flat-square" height="20" alt="Version" />
+  <img src="https://img.shields.io/static/v1?label=channel&amp;message=production&amp;color=238636&amp;style=flat-square" height="20" alt="Release channel" />
   <img src="https://img.shields.io/static/v1?label=license&amp;message=Apache-2.0&amp;color=57606a&amp;style=flat-square" height="20" alt="Apache-2.0 license" />
 </p>
 
@@ -15,8 +15,8 @@ GitHub Copilot Desktop or a local Copilot CLI session. The
 | Field | Value |
 | --- | --- |
 | Plugin | `fotor@fotor-ai` |
-| Version | `0.15.0-test.2` |
-| Package channel | `test` |
+| Version | `0.15.0` |
+| Package channel | `production` |
 | Host baseline | GitHub Copilot Desktop `1.5.0` (**This computer**) · Copilot CLI `1.0.116` |
 | MCP endpoint | `https://mcp.fotor.com/mcp` |
 
@@ -28,7 +28,7 @@ GitHub Copilot Desktop or a local Copilot CLI session. The
 
 1. Open a project on **This computer**. In **Customize**, open marketplace
    settings next to the marketplace selector and choose **Add marketplace**.
-2. Enter `https://github.com/fotor-ai/fotor-agent-plugins.git#release/test`. Select the **fotor-ai** marketplace,
+2. Enter `fotor-ai/fotor-agent-plugins`. Select the **fotor-ai** marketplace,
    search for **Fotor** and click **Install**.
 3. Under **Installed**, check the Fotor version. Under **Skills** and **MCP**,
    check the six Fotor skills and the plugin's `fotor` service. Use your
@@ -39,7 +39,7 @@ GitHub Copilot Desktop or a local Copilot CLI session. The
 Register Fotor's marketplace, then install the plugin.
 
 ```bash
-copilot plugin marketplace add https://github.com/fotor-ai/fotor-agent-plugins.git#release/test
+copilot plugin marketplace add fotor-ai/fotor-agent-plugins
 copilot plugin install fotor@fotor-ai
 copilot plugin list --json
 copilot skill list --json
