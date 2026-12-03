@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fotor": {
+      "url": "https://mcp.fotor.com/mcp",
+      "tokenScope": "user"
+    }
+  }
+}
