@@ -99,7 +99,7 @@ Available models, parameters, and operations come from the connected Fotor servi
 <tr>
 <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/dsh-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/dsh.svg" /><img src="assets/agents/dsh.svg" width="20" height="20" alt="" align="absmiddle" /></picture>&nbsp; <strong>DeepSeek Harness</strong></td>
 <td align="center"><picture><img src="assets/agents/client-web.svg" width="18" height="18" alt="Web" title="Web" align="absmiddle" /></picture></td>
-<td align="center">0.8.1</td>
+<td align="center">0.8.2</td>
 <td align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/status/released-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/status/released.svg" /><img src="assets/status/released.svg" width="88" height="24" alt="Released" align="absmiddle" /></picture></td>
 <td align="center"><a href="#dsh">Install</a></td>
 </tr>
@@ -543,36 +543,66 @@ pi list
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/agents/dsh-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/agents/dsh.svg" /><img src="assets/agents/dsh.svg" width="24" height="24" alt="" align="absmiddle" /></picture>&nbsp; DeepSeek Harness
 
-DeepSeek Harness is abbreviated as `dsh` in commands and native identifiers. Its Fotor Bundle is distributed only through the separate **[dsh-fotor-plugin repository](https://github.com/fotor-ai/dsh-fotor-plugin)**. This snapshot contains installation guidance, not a DeepSeek Harness package. The repository root remains the Pi entry.
+Fotor **0.8.2** for DeepSeek Harness Web is distributed through [its own GitHub repository](https://github.com/fotor-ai/dsh-fotor-plugin) and npm. DeepSeek Harness is abbreviated as `dsh` in commands. The collection root installs the Pi package.
+
+### Requirements
+
+Use DeepSeek Harness Web `>=0.3.0-rc.1` and a stable Node.js version matching `^24.22.3 || >=26.13.1`. Fotor 0.8.2 was verified on Web 0.3.0-rc.2. The npm package includes **mcp-remote 0.18.3**. Git installations download the bridge automatically.
 
 ### DeepSeek Harness installation
 
-#### Production release
+Choose one source. If you already use Fotor 0.8.1, [update it in place](#upgrade-from-081).
 
-First verify that the selected revision contains the DeepSeek Harness Bundle. Install this scoped package and its pinned bridge dependency to the chosen profile. Select Web **Enable now** or load the CLI profile; both components then configure automatically unless explicit user settings disable them.
+#### Install from Web
+
+1. Open **Plugins → Add plugin → Official npm registry**.
+2. Enter `@fotor-ai/dsh-fotor-plugin`. This follows the npm `latest` tag.
+3. Install the plugin, check that the version is **0.8.2** and select **Enable now**.
+
+#### Install from npm
+
+To install the exact version shown above, run this command for the Web profile.
+
+```bash
+dsh plugin --profile web add "@fotor-ai/dsh-fotor-plugin@0.8.2" --ignore-scripts
+```
+
+#### Install from GitHub
 
 ```bash
 dsh plugin --profile web add "git+https://github.com/fotor-ai/dsh-fotor-plugin.git" --ignore-scripts
 ```
 
-From 0.6.0, the identity is `@fotor-ai/dsh-fotor-plugin`. Installing Fotor automatically obtains mcp-remote 0.15.2: Git sources download the dependency and npm artifacts carry its complete runtime tree. Stable Node 24.2.0 or later within 24.x, or stable Node 26.x, is required. To install this release from npm, run `dsh plugin --profile web add "@fotor-ai/dsh-fotor-plugin" --ignore-scripts`. Verify the installed version in the selected profile.
+After either command, check the installed version in Web and select **Enable now**.
 
-From 0.6.1, select Web **Enable now** after installation, or load the CLI profile. Host activation automatically configures and enables skills and MCP unless explicit user overrides disable them. Existing accepted authorization is reused; otherwise the bridge opens browser consent. Downloading the package alone runs no hook. Follow the [complete guide](https://github.com/fotor-ai/dsh-fotor-plugin/blob/HEAD/INSTALL.md), [optional full configuration example](https://github.com/fotor-ai/dsh-fotor-plugin/blob/HEAD/configuration.example.yml) and [authorization instructions](https://github.com/fotor-ai/dsh-fotor-plugin/blob/HEAD/INSTALL.md#6-authorize-then-enable-the-connection). Preserve the external credential directory and daily browser state. Model login and website access are separate steps.
+### Upgrade from 0.8.1
 
-For npm updates, use `dsh plugin --profile web update "@fotor-ai/dsh-fotor-plugin@<target-version>" --ignore-scripts` with an explicitly published target. Retain the original profile and custom `--store-dir` for updates/removal, preserve release-age protection, complete valid configuration and explicit disabled states, and verify the actual installed version and new-process skill paths. See the [maintenance instructions](https://github.com/fotor-ai/dsh-fotor-plugin/blob/HEAD/INSTALL.md#7-use-update-or-remove-fotor).
+Web 0.3.0-rc.1 and 0.3.0-rc.2 skip Fotor 0.8.1 at startup. Keep the existing installation, profile and source. If you used a custom `--store-dir`, pass it again. Keep the package manager's release-age protection enabled.
 
-The declared host range is `>=0.2.1-rc.2 <0.3.0-0`; current acceptance uses Linux Web 0.2.1-rc.3, with earlier rc.2 results retaining their original scope. A matching version is not automatically tested.
+**npm** (including Web installs from the official registry)
+
+```bash
+dsh plugin --profile web update "@fotor-ai/dsh-fotor-plugin@0.8.2" --ignore-scripts
+```
+
+**GitHub** installations that track a branch can update the recorded source. For a pinned installation, specify the new tag or full commit in the same repository. Follow the [Git update commands](https://github.com/fotor-ai/dsh-fotor-plugin/blob/v0.8.2/INSTALL.md#7-use-update-or-remove-fotor).
+
+Keep explicit settings, disabled components and the OAuth directory. Restart Web and verify the installed version, six Fotor skills and the connection if MCP is enabled.
+
+### Authorization and verification
+
+The bridge reuses valid Fotor authorization or opens a browser for consent. Check that the connected service lists Fotor tools. Signing in to the model provider and signing in to the Fotor website are separate steps.
+
+[Installation guide](https://github.com/fotor-ai/dsh-fotor-plugin/blob/v0.8.2/INSTALL.md) · [Authorization instructions](https://github.com/fotor-ai/dsh-fotor-plugin/blob/v0.8.2/INSTALL.md#6-authorize-and-verify-the-connection) · [Optional configuration example](https://github.com/fotor-ai/dsh-fotor-plugin/blob/v0.8.2/configuration.example.yml)
 
 <details>
 <summary>Migrate an existing installation</summary>
 
 ### Migrate an existing subdirectory installation
 
-Existing installations from this repository do not migrate through an ordinary update. Record the source, profile, package-manager store, installed path and external configuration; stop both Fotor components. Natively remove the old Bundle using `dsh plugin --profile web remove fotor --config.ignore-scripts=true`, then add the independent source above in the original profile/store. Version 0.6.1 resolves new runtime paths automatically when no explicit override applies. Preserve valid complete configuration and disabled settings; correct or remove only obsolete path overrides through native configuration. Preserve the old external bridge directory, credential directory, model configuration and connection/security parameters.
+Only installations from the old collection subdirectory need this migration. Record the original source, profile, store, installed path and overrides. Stop both Fotor components and remove the old Bundle with `dsh plugin --profile web remove fotor --config.ignore-scripts=true`, keeping any custom `--store-dir`.
 
-Retain exactly one `@fotor-ai/dsh-fotor-plugin` source and one component pair. Future native updates follow the independent repository. Historical v0.5.0 snapshots remain unchanged; the old subdirectory is not a continuing installation or update channel. See [maintenance instructions](https://github.com/fotor-ai/dsh-fotor-plugin/blob/HEAD/INSTALL.md#7-use-update-or-remove-fotor).
-
-Uninstall retains external credentials and does not revoke server consent. Same-profile reinstall can reuse accepted authorization, while a changed profile or rejected cache may require consent. Confirm the new connection through actual discovery and a read-only query.
+Install one independent source above in the same profile and store. Preserve external credentials, model settings, disabled components and connection settings. Correct only obsolete path overrides. Restart Web and verify that one Fotor installation supplies the skills and MCP service. See [maintenance instructions](https://github.com/fotor-ai/dsh-fotor-plugin/blob/v0.8.2/INSTALL.md#7-use-update-or-remove-fotor).
 
 
 DeepSeek Harness is independently versioned; this collection does not advance either of its release channels.
@@ -1113,7 +1143,7 @@ if the service needs authorization.
 - [Claude Code plugin guide](plugins/claude-code/fotor/README.md)
 - [Cursor plugin guide](plugins/cursor/fotor/README.md)
 - [Pi plugin guide](plugins/pi/fotor/README.md)
-- [DeepSeek Harness installation guide](https://github.com/fotor-ai/dsh-fotor-plugin/blob/HEAD/INSTALL.md)
+- [DeepSeek Harness installation guide](https://github.com/fotor-ai/dsh-fotor-plugin/blob/v0.8.2/INSTALL.md)
 - [Kimi Code Desktop / CLI plugin guide](https://github.com/fotor-ai/kimi-fotor-plugin#readme)
 - [OpenCode installation guide](https://github.com/fotor-ai/opencode-fotor-plugin#readme)
 - [Kilo CLI plugin guide](plugins/kilo/fotor/README.md)
